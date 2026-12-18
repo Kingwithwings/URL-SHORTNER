@@ -1,0 +1,37 @@
+ .vscode/settings.json                                                         |    3 [32m+[m
+ backend/shortner/.dockerignore                                                |    7 [32m+[m
+ backend/shortner/.gitignore                                                   |    4 [32m+[m
+ backend/shortner/Dockerfile                                                   |   19 [32m+[m
+ backend/shortner/pom.xml                                                      |    4 [32m+[m[31m-[m
+ backend/shortner/src/main/java/com/url/shortner/controller/UrlController.java |   65 [32m+[m
+ backend/shortner/src/main/java/com/url/shortner/dto/UrlRequestDto.java        |   38 [32m+[m
+ backend/shortner/src/main/java/com/url/shortner/dto/UrlResponseDto.java       |   53 [32m+[m
+ backend/shortner/src/main/java/com/url/shortner/entity/Url.java               |   65 [32m+[m
+ backend/shortner/src/main/java/com/url/shortner/repository/UrlRepository.java |   27 [32m+[m
+ backend/shortner/src/main/java/com/url/shortner/service/UrlService.java       |  175 [32m+++[m
+ backend/shortner/src/main/java/com/url/shortner/util/ShortCodeGenerator.java  |   29 [32m+[m
+ backend/shortner/src/main/resources/application.properties                    |   18 [32m+[m
+ backend/shortner/src/test/java/com/url/shortner/config/CorsConfig.java        |   22 [32m+[m
+ backend/shortner/src/test/java/com/url/shortner/service/UrlServiceTest.java   |  206 [32m+++[m
+ .../shortner/src/test/java/com/url/shortner/util/ShortCodeGeneratorTest.java  |   24 [32m+[m
+ frontend/.env                                                                 |    1 [32m+[m
+ frontend/.gitignore                                                           |   24 [32m+[m
+ frontend/README.md                                                            |   16 [32m+[m
+ frontend/eslint.config.js                                                     |   21 [32m+[m
+ frontend/index.html                                                           |   13 [32m+[m
+ frontend/package-lock.json                                                    | 2819 [32m+++++++++++++++++++++++++++++++++++[m
+ frontend/package.json                                                         |   28 [32m+[m
+ frontend/public/favicon.svg                                                   |    1 [32m+[m
+ frontend/public/icons.svg                                                     |   24 [32m+[m
+ frontend/src/App.css                                                          |  378 [32m+++++[m
+ frontend/src/App.jsx                                                          |  112 [32m++[m
+ frontend/src/api/urlApi.js                                                    |   23 [32m+[m
+ frontend/src/assets/hero.png                                                  |  Bin [31m0[m -> [32m13057[m bytes
+ frontend/src/assets/react.svg                                                 |    1 [32m+[m
+ frontend/src/assets/vite.svg                                                  |    1 [32m+[m
+ frontend/src/components/UrlForm.jsx                                           |   76 [32m+[m
+ frontend/src/components/UrlResult.jsx                                         |  107 [32m++[m
+ frontend/src/index.css                                                        |   44 [32m+[m
+ frontend/src/main.jsx                                                         |   10 [32m+[m
+ frontend/vite.config.js                                                       |   15 [32m+[m
+ 36 files changed, 4471 insertions(+), 2 deletions(-)
